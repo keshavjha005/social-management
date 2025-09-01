@@ -105,7 +105,7 @@ const Update = ({setOpenUpdate, user}) => {
           <label className="block uppercase tracking-wide  text-xs font-bold mb-2" htmlFor="grid-first-name">
             Instagram
           </label>
-          <input className="input input-bordered" type="text" placeholder="https://www.instagram.com/louay_xbs/" name="instagram" onChange={handleChange} disabled />
+          <input className="input input-bordered" type="text" placeholder="" name="instagram" onChange={handleChange} disabled />
           
         </div>
         <div className="w-full md:w-1/2 px-3">
@@ -123,7 +123,7 @@ const Update = ({setOpenUpdate, user}) => {
           <label className="block uppercase tracking-wide  text-xs font-bold mb-2" htmlFor="grid-first-name">
             email
           </label>
-          <input className="input input-bordered" type="email" placeholder="contactxloy@gmail.com" name="email" onChange={handleChange} disabled />
+          <input className="input input-bordered" type="email" placeholder="contactkeshav@gmail.com" name="email" onChange={handleChange} disabled />
           
         </div>
         <div className="w-full md:w-1/2 px-3">

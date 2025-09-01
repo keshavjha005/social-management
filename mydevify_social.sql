@@ -147,8 +147,8 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `username`, `email`, `password`, `name`, `coverPic`, `profilePic`, `city`, `website`, `bio`, `facebookProfile`, `instagramProfile`, `XProfile`) VALUES
-(1, 'xLoy', 'contactxloy@gmail.com', '$2a$10$CcYmjwVjtrHMl.sYvDQc3OlkNT1pkBcorlrkUIzkyIx7pGYN/a6lG', 'Bousaadi Louay', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
-(2, 'Example', 'contactxloy@gmail.com', '$2a$10$Txv.Mg0hqpVv7Bof4KZRr.CyaGa1CEBiT6fS15mfZWSIE6AV95MjK', 'example example', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+(1, 'keshav', 'contactkeshav@gmail.com', '$2a$10$CcYmjwVjtrHMl.sYvDQc3OlkNT1pkBcorlrkUIzkyIx7pGYN/a6lG', 'Bousaadi Louay', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL),
+(2, 'Example', 'contactkeshav@gmail.com', '$2a$10$Txv.Mg0hqpVv7Bof4KZRr.CyaGa1CEBiT6fS15mfZWSIE6AV95MjK', 'example example', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
 
 --
 -- Indexes for dumped tables
